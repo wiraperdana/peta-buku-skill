@@ -1,5 +1,8 @@
 # peta-buku-skill
 
+> **Merged into [`book-outline-skill`](https://github.com/wiraperdana/book-outline-skill) (21 December 2026).**
+> `peta-buku` has been merged into `book-outline` and is now maintained there as an official alias (`peta-buku` / `book-outline`) with a deterministic SVG renderer. Use `https://github.com/wiraperdana/book-outline-skill` for new installations and updates.
+
 Skill Agent untuk membuat infografis landscape dari kerangka dan alur isi buku, slide, serta materi lain yang dapat dibaca. Setiap klaim dirujuk ke bagian sumber. Pengguna juga dapat memberi arah penerapan tertentu; implikasi dari agent diberi label sebagai sintesis.
 
 ## Pakai

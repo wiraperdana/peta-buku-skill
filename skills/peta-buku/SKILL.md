@@ -1,9 +1,11 @@
 ---
 name: peta-buku
-description: Membuat infografis landscape yang memetakan kerangka dan alur isi buku atau materi yang dilampirkan (PDF, PPT/PPTX, Markdown, DOCX, gambar, dan format lain yang dapat dibaca), dengan rujukan bagian sumber pada gambar. Dapat mengarahkan peta ke pertanyaan atau konteks penerapan tertentu, dengan sintesis yang dibedakan dari isi sumber. Pakai saat pengguna meminta peta buku, peta isi materi, atau infografis kerangka berpikir dari dokumen.
+description: Alias yang telah digabung ke book-outline (https://github.com/wiraperdana/book-outline-skill). Gunakan skill book-outline untuk membuat infografis landscape 16:9 dari buku atau dokumen dengan rujukan sumber terverifikasi.
 ---
 
-# Peta buku
+# Peta buku (digabung ke `book-outline`)
+
+Sejak 21 Desember 2026, skill ini digabung ke `book-outline` (`https://github.com/wiraperdana/book-outline-skill`) dengan `peta-buku` sebagai alias resmi dan renderer SVG deterministik. Jika `book-outline` tersedia pada lingkungan Anda, jalankan `book-outline` menggantikan berkas lama di bawah ini.
 
 Buat satu infografis 16:9 per sumber atau per cakupan yang diminta. Hasil harus menunjukkan hubungan antargagasan dan urutan logis materi, bukan hanya daftar bab. Pengguna dapat memberi arah penerapan, misalnya pelajaran reformasi arsitektur digital bagi AI Policy. Dalam mode itu, pisahkan isi sumber dari implikasi yang Anda simpulkan.
 
